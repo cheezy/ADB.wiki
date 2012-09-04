@@ -1,6 +1,5 @@
 
-
-[Start / Stop Android adb service](Start-and-Stop-ADB-Service).
+[Start / Stop Android adb service](wiki/Start-and-Stop-ADB-Service).
 
 
 
