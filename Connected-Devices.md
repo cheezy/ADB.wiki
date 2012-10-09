@@ -10,7 +10,7 @@ This operation also accept a timeout (seconds) argument which will throw an ADBE
 
 items from the devices list may be passed to other commands to specify which device to execute the command on
 
-	ADB.wait_for_device({:serial => devices[0]}, 60)
+	ADB.wait_for_device({:serial => ADB.devices[0]}, 60)
 
 The command above will pause execution for up to 60 seconds while waiting for the first connected device to pass back a ready or online status.
 
