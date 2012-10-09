@@ -1,1 +1,17 @@
-placeholder
+### Installing an Application
+
+It is possible to install an application apk file using the adb gem.
+
+	sn = ADB.devices[0]
+	ADB.wait_for_device({:serial => sn}, 60)
+	ADB.install YourApplication.apk, {:serial => sn}, 60
+
+This operation will typically be setup using the wait_for_device command to ensure that the android device is online before attempting to install any applications
+
+### Uninstalling an Application
+
+Applications may also be removed from an android device
+
+	ADB.uninstall 'com.example.android.apis', {:serial => ADB.devices[0]}
+
+The first argument to the uninstall command is the package name used in your android application's manifest file.
